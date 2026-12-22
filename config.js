@@ -1,3 +1,1 @@
-// Вставьте URL развёрнутого веб-приложения Apps Script (заканчивается на /exec).
-// Здесь НЕ должно быть токена бота или паролей.
-window.HOME_API_URL = "";
+window.HOME_API_URL = "https://script.google.com/macros/s/AKfycbwiJ-Se-7ARO9PUH0yeIOdfewPjXQq0svUpcTO_VSQ6tKJaqTI-MDn5u9e_xBxhdtbk/exec";
